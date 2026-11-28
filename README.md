@@ -1,3 +1,7 @@
+<!-- cowlsly-labs-animated-banner -->
+<p align="center"><img src="assets/branding/animations/cowlsly-labs-twin-dance.gif" width="280" alt="Cowlsly Labs — Marla and Ussylia dancing" /></p>
+<!-- /cowlsly-labs-animated-banner -->
+
 # Cowlsly Labs — Project Template
 
 > Replace the title and project-specific content when creating a repository. Start with [READTHIS1ST.md](READTHIS1ST.md).
