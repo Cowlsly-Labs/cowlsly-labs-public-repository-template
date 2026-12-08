@@ -1,17 +1,54 @@
-<!-- cowlsly-labs-animated-banner -->
-<p align="center"><img src="assets/branding/animations/cowlsly-labs-twin-dance.gif" width="280" alt="Cowlsly Labs — Marla and Ussylia dancing" /></p>
-<!-- /cowlsly-labs-animated-banner -->
+<p align="center">
+  <img src="brand/logos/master/cowlsly-labs-master-1024.png" alt="Cowlsly Labs" width="360">
+</p>
 
-# Cowlsly Labs — Project Template
+# Cowlsly Labs Public Repository Template
 
-> Replace the title and project-specific content when creating a repository. Start with [READTHIS1ST.md](READTHIS1ST.md).
+The starting point for a new public Cowlsly Labs repository: README, licence, contribution and security files, plus the canonical brand assets.
 
-This is a reusable organisation-ready foundation, not a functioning application. See [AGENTS.md](AGENTS.md), [SECURITY.md](SECURITY.md), [LICENSE](LICENSE), and [the presentation standard](docs/standards/document-presentation-v1.md).
+**Status:** maintenance · **Version:** 1.1.0 · **Updated:** 2026-12-08
 
-## Project overview
-Describe the product, audience, scope, status, architecture and how to run/test it.
+## What it is
 
-## Before publishing
-Verify the actual rights holder, licences of dependencies and contributions, visibility, sensitive documents and GitHub settings. The template's licence is provisional and is not an end-user agreement. Do not publish the internal reference blueprint or artwork without confirming publication permission. Template copies include all tracked files; remove internal material while the new repository is private before making it public.
+A template repository. Use it as the GitHub template for a new public project, then replace the README body, `PROJECT.yml`, the `docs/` examples and the `packages/` placeholder with the real thing.
 
-© 2026 Cowlsly Labs (brand attribution; confirm legal rights holder separately).
+It is also the **canonical copy of the 21 brand assets** under `brand/logos/`, which the rest of the estate links to at a pinned commit. Do not recolour, flatten or re-export those files.
+
+## Quick start
+
+**Prerequisites**
+
+- Node.js 20+ (template check only)
+
+```bash
+gh repo create <org>/<name> --template Cowlsly-Labs/cowlsly-labs-public-repository-template --public
+git clone https://github.com/<org>/<name>.git
+cd <name>
+```
+
+Then edit `README.md`, `PROJECT.yml` and the files in `docs/`. The template check workflow runs on pull requests.
+
+## Project structure
+
+```text
+  README.md, PROJECT.yml, LICENSE, SECURITY.md, CONTRIBUTING.md
+  docs/             schema, template guidance and example documents
+  packages/         placeholder package layout
+  .github/          CI and issue/PR templates
+  brand/logos/      the 21 canonical brand assets (master, simple, lockups)
+```
+
+## Security and permissions
+
+- **Data:** None; template content only.
+- **Permissions:** None.
+- **Secrets:** Never committed — this repository is public. A generated project must keep keys in its platform secret store.
+- **Reporting a vulnerability:** See [SECURITY.md](SECURITY.md).
+
+## Licence
+
+Apache License 2.0 — see [LICENSE](LICENSE).
+
+---
+
+©2026 Cowlsly Labs.
