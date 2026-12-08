@@ -1,0 +1,33 @@
+name: cowlsly-brand-assets
+
+on:
+  push:
+    paths:
+      - .github/workflows/cowlsly-brand-assets.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: brand/cowlsly-sweep-2
+      - name: Copy canonical brand assets
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r path url; do
+            [ -z "$path" ] && continue
+            dest="brand/${path#assets/}"
+            mkdir -p "$(dirname "$dest")"
+            curl -fsSL --retry 3 -o "$dest" "$url"
+          done < .brand-tmp/manifest.txt
+          echo "copied: $(find brand/logos -type f | wc -l) files"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add brand/logos
+          git commit -m 'chore(brand): add 21 canonical Cowlsly Labs logo assets'
+          git push origin HEAD:brand/cowlsly-sweep-2
