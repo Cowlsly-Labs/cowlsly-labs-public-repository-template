@@ -2,6 +2,10 @@
   <img src="brand/logos/full/circle.png" width="180" alt="Cowlsly Labs">
 </p>
 
+<!-- cowlsly-labs-animated-banner -->
+<p align="center"><img src="assets/branding/animations/cowlsly-labs-beach-trio.gif" width="540" alt="Cowlsly Labs: Marla, Ussylia and Sascha on the beach" /></p>
+<!-- /cowlsly-labs-animated-banner -->
+
 # Cowlsly Labs Public Repository Template
 
 The starting point for a new public Cowlsly Labs repository: README, licence, contribution and security files, plus the canonical brand assets.
