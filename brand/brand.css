@@ -6,27 +6,21 @@
  */
 
 :root {
-  --cl-ivory: #f5f1e8;
-  --cl-ivory-light: #fffcf7;
-  --cl-marble: #ede8df;
-  --cl-gold: #c9a96e;
-  --cl-gold-deep: #94713e;
-  --cl-emerald: #008f65;
-  --cl-emerald-deep: #006b4c;
-  --cl-charcoal: #252321;
-  --cl-ruby: #b3202c;
+  --cl-ivory: #F5F0EB;
+  --cl-gold: #D4A843;
+  --cl-charcoal: #1A1A2E;
+  --cl-ruby: #C90016;
+  --cl-emerald: #00A86B;
 
   --cl-surface: var(--cl-ivory);
-  --cl-surface-raised: var(--cl-ivory-light);
   --cl-on-surface: var(--cl-charcoal);
-  --cl-accent: var(--cl-emerald);
-  --cl-accent-quiet: #e6f1e8;
+  --cl-accent: var(--cl-gold);
   --cl-success: var(--cl-emerald);
-  --cl-warning: var(--cl-gold-deep);
+  --cl-warning: var(--cl-gold);
   --cl-danger: var(--cl-ruby);
 
   --cl-border: var(--cl-gold);
-  --cl-border-quiet: #ddd5c6;
+  --cl-border-quiet: #e8d7b3;
   --cl-radius-sm: 4px;
   --cl-radius-md: 8px;
   --cl-radius-lg: 16px;
@@ -35,28 +29,28 @@
 }
 
 :root[data-theme="dark"] {
-  --cl-surface: #252321;
-  --cl-surface-raised: #363331;
-  --cl-on-surface: #f5f1e8;
-  --cl-accent: #008f65;
-  --cl-accent-quiet: #1e362d;
-  --cl-success: #008f65;
-  --cl-warning: #c9a96e;
-  --cl-danger: #b3202c;
+  --cl-surface: #1A1A2E;
+  --cl-surface-raised: #2a2a3c;
+  --cl-on-surface: #F5F0EB;
+  --cl-accent: #D4A843;
+  --cl-accent-quiet: #3a2f0f;
+  --cl-success: #00A86B;
+  --cl-warning: #D4A843;
+  --cl-danger: #C90016;
   --cl-border: #8a8175;
   --cl-border-quiet: #3f3b37;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --cl-surface: #252321;
-    --cl-surface-raised: #363331;
-    --cl-on-surface: #f5f1e8;
-    --cl-accent: #008f65;
-    --cl-accent-quiet: #1e362d;
-    --cl-success: #008f65;
-    --cl-warning: #c9a96e;
-    --cl-danger: #b3202c;
+    --cl-surface: #1A1A2E;
+    --cl-surface-raised: #2a2a3c;
+    --cl-on-surface: #F5F0EB;
+    --cl-accent: #D4A843;
+    --cl-accent-quiet: #3a2f0f;
+    --cl-success: #00A86B;
+    --cl-warning: #D4A843;
+    --cl-danger: #C90016;
     --cl-border: #8a8175;
     --cl-border-quiet: #3f3b37;
   }

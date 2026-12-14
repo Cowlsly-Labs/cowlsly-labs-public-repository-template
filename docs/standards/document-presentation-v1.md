@@ -4,10 +4,10 @@ Approved visual reference: Cowlsly Sovereign Vault — Product Blueprint v2.0 (2
 
 ## Brand and layout
 - Use genuine Cowlsly Labs artwork from the organisation's branding-cowlsly-labs repository or DriveSyncFiles / Cowlsly Labs / Asset Studio / 02_Branding. Never fabricate a replacement logo. Preserve aspect ratio and transparency.
-- Reference assets: cowsly_horizontal_small_REAL_transparent.png (header), cowsly_mascot_REAL_transparent.png (cover artwork). Use the shield artwork only where appropriate.
-- Palette: charcoal #17191F, ruby #C90016, emerald #00A86B, mother-of-pearl off-white. Use high contrast; reserve ruby/emerald for emphasis and meaningful distinctions, not body text alone.
+- Reference assets: cowlsly_horizontal_small_REAL_transparent.png (header). Use the shield artwork only where appropriate.
+- Palette: Ivory Marble #F5F0EB (primary background surface), Champagne Gold #D4A843 (accent / metallic highlight), Charcoal #1A1A2E (primary text / contrast), Ruby #C90016 (Marla twin identity), Emerald #00A86B (Ussylia twin identity). Use high contrast; reserve ruby/emerald for emphasis and meaningful distinctions, not body text alone.
 - Recommended A4 portrait, 2–4 pages for concise blueprints; 15–20 mm margins, consistent grid, readable sans-serif type, 10–12 pt body, 18–30 pt page titles. These are implementation defaults, not measurements extracted from the reference.
-- Logo on every page; document title/version in header; ©2026 Cowlsly Labs (update year as appropriate), date, status and page number in footer. Use original mascot or relevant approved illustration on the opening page.
+- Logo on every page; document title/version in header; ©2026 Cowlsly Labs (update year as appropriate), date, status and page number in footer. Use relevant approved illustration on the opening page.
 
 ## Information architecture
 1. Lead with purpose, audience, outcome and first priority.

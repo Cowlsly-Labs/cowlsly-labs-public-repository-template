@@ -15,7 +15,7 @@ Sweep 2 applied the Cowlsly Labs kit (`branding-cowlsly-labs` @ `459596f`). This
 
 ## Palette
 
-Ivory `#F5F1E8` · Light ivory `#FFFCF7` · Marble `#EDE8DF` · Gold `#C9A96E` · Deep gold `#94713E` · Emerald `#008F65` · Deep emerald `#006B4C` · Charcoal `#252321` · Ruby `#B3202C`. Wordmark: Playfair Display 700 as outlines. Footer: `©2026 Cowlsly Labs.`
+Ivory Marble `#F5F0EB` · Champagne Gold `#D4A843` · Charcoal `#1A1A2E` · Ruby Red `#C90016` · Emerald Green `#00A86B`. Wordmark: Playfair Display 700 as outlines. Footer: `©2026 Cowlsly Labs.`
 
 ## Follow-up
 
