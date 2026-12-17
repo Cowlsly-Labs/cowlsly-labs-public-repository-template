@@ -10,13 +10,13 @@
 
 The starting point for a new public Cowlsly Labs repository: README, licence, contribution and security files, plus the canonical brand assets.
 
-**Status:** maintenance · **Version:** 1.1.0 · **Updated:** 2026-12-08
+**Status:** maintenance · **Version:** 1.2.0 · **Updated:** 2026-12-17
 
 ## What it is
 
 A template repository. Use it as the GitHub template for a new public project, then replace the README body, `PROJECT.yml`, the `docs/` examples and the `packages/` placeholder with the real thing.
 
-It is also the **canonical copy of the 21 brand assets** under `brand/logos/`, which the rest of the estate links to at a pinned commit. Do not recolour, flatten or re-export those files.
+It is also the **canonical copy of the six owner-artwork logos** under `brand/logos/`: `full/square.png`, `full/circle.png`, `full/ivory-square.png`, `simple/square.png`, `simple/circle.png`, `simple/bar.png`. The full 21-asset set — master, outline, solid and lockups — lives on branch `brand/cowlsly-sweep-2`; this `root` branch deliberately carries only the six real artwork files. Do not recolour, flatten or re-export these files.
 
 ## Quick start
 
@@ -39,7 +39,7 @@ Then edit `README.md`, `PROJECT.yml` and the files in `docs/`. The template chec
   docs/             schema, template guidance and example documents
   packages/         placeholder package layout
   .github/          CI and issue/PR templates
-  brand/logos/      the 21 canonical brand assets (master, simple, lockups)
+  brand/logos/      six owner-artwork logos (full, simple); full 21-asset set on brand/cowlsly-sweep-2
 ```
 
 ## Security and permissions

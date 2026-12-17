@@ -13,6 +13,12 @@ Sweep 2 applied the Cowlsly Labs kit (`branding-cowlsly-labs` @ `459596f`). This
 
 - `docs/`, `packages/`, `PROJECT.yml`, `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md` and the CI workflows are untouched; no deletions or renames.
 
+## Root vs brand/cowlsly-sweep-2
+
+- `root` carries **six** owner-artwork logos: `full/square.png`, `full/circle.png`, `full/ivory-square.png`, `simple/square.png`, `simple/circle.png`, `simple/bar.png`.
+- `brand/cowlsly-sweep-2` carries the full **21**-asset set, including `master/*`, `simple/*-outline-*`, `simple/*-solid-*` and `simple/lockup/*`.
+- Commit `13ad085` deleted the redrawn SVGs and master/outline/lockup files from `root` because they were the wrong artwork; only the owner's real six remained. Do not restore those SVGs.
+
 ## Palette
 
 Ivory Marble `#F5F0EB` · Champagne Gold `#D4A843` · Charcoal `#1A1A2E` · Ruby Red `#C90016` · Emerald Green `#00A86B`. Wordmark: Playfair Display 700 as outlines. Footer: `©2026 Cowlsly Labs.`
@@ -20,6 +26,7 @@ Ivory Marble `#F5F0EB` · Champagne Gold `#D4A843` · Charcoal `#1A1A2E` · Ruby
 ## Follow-up
 
 - Because this is the pinned source, a future brand release must update `brand/logos/` here first and then bump the commit the other repositories reference.
+- `.brand-tmp/manifest.txt` is a transient build aid on `brand/cowlsly-sweep-2` for the `cowlsly-brand-assets` workflow; it is intentionally not carried on `root`. Its signed URLs expire one hour after issue.
 
 ## Logo artwork
 
